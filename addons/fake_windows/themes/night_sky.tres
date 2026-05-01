@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://addons/fake_windows/runtime/fake_window_theme.gd" id="1"]
+[ext_resource type="PackedScene" path="res://addons/fake_windows/scenes/night_sky.tscn" id="2"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Night Sky"
+scene = ExtResource("2")
+viewport_size = Vector2i(512, 512)
+parallax_strength = 30.0
+emission_energy = 1.2
+modulate = Color(1, 1, 1, 1)

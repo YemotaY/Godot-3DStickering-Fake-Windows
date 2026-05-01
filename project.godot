@@ -1,0 +1,17 @@
+; Engine configuration file for the Stickering demo project.
+config_version=5
+
+[application]
+
+config/name="3DStickering+FakeWindows"
+config/description="Plugin + demo: place stickers/decals on 3D surfaces and create room feeling with fake windows."
+run/main_scene="res://demo/demo.tscn"
+config/features=PackedStringArray("4.6")
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/stickering/plugin.cfg", "res://addons/fake_windows/plugin.cfg")
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
